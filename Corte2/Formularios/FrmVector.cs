@@ -25,7 +25,19 @@ namespace Corte2.Formularios
                 nota.AgregarNota(int.Parse(tbNota.Text));
                 tbNota.Clear();
                 lblNotas.Text = nota.Show();
+
+                progressBar1.Value = (Nota.pos * 100) / 10;
             }
+        }
+
+        private void tbNota_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void progressBar1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

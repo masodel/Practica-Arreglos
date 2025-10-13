@@ -60,6 +60,7 @@
             this.tbNota.Name = "tbNota";
             this.tbNota.Size = new System.Drawing.Size(142, 20);
             this.tbNota.TabIndex = 2;
+            this.tbNota.TextChanged += new System.EventHandler(this.tbNota_TextChanged);
             this.tbNota.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tbNota_KeyDown);
             // 
             // progressBar1
@@ -68,6 +69,7 @@
             this.progressBar1.Name = "progressBar1";
             this.progressBar1.Size = new System.Drawing.Size(395, 23);
             this.progressBar1.TabIndex = 3;
+            this.progressBar1.Click += new System.EventHandler(this.progressBar1_Click);
             // 
             // lblNotas
             // 

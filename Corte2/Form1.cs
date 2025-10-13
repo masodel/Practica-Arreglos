@@ -22,5 +22,25 @@ namespace Corte2
         {
             new FrmVector().ShowDialog();
         }
+
+        private void x2ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmMatriz2x2().Show();
+        }
+
+        private void x3ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmMatriz3x3().Show();
+        }
+
+        private void cadenaDeTextoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmString().Show(); 
+        }
+
+        private void x4ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmMatriz4x4().Show();
+        }
     }
 }
